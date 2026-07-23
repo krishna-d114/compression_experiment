@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@webfuse-com/d2snap": "github:webfuse-com/D2Snap"
+    "@webfuse-com/d2snap": "github:webfuse-com/D2Snap",
+    "jsdom": "^29.1.1"
   }
 }
